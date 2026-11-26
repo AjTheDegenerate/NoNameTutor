@@ -340,6 +340,27 @@ export default function Home(){
 
   const chapterData=featureData;
   return <main className="app-shell" ref={appRoot}>
+    <section
+      role="alert"
+      aria-label="Project status announcement"
+      style={{
+        width: "min(100% - 32px, 1180px)",
+        margin: "24px auto 0",
+        padding: "clamp(28px, 6vw, 64px)",
+        border: "2px solid #43f5c3",
+        borderRadius: "18px",
+        background: "#0b1511",
+        color: "#f3fff9",
+        boxShadow: "0 12px 40px rgba(0,0,0,.24)"
+      }}
+    >
+      <p style={{ margin: "0 0 18px", color: "#43f5c3", fontSize: "clamp(14px, 2vw, 18px)", fontWeight: 800, letterSpacing: ".12em", textTransform: "uppercase" }}>
+        Important announcement
+      </p>
+      <h1 style={{ margin: 0, maxWidth: "1050px", fontSize: "clamp(28px, 5.2vw, 64px)", lineHeight: 1.12, letterSpacing: "-.035em", fontWeight: 800 }}>
+        attention all users, this website is incomplete and it will remain that way, due to some unexpected changes in the curriculum. I will soon make a more universal version, but this project is as of now obsolete
+      </h1>
+    </section>
     <header className="topbar">
       <button className="brand" onClick={()=>setTab("learn")} aria-label="NoNameTutor home"><span className="brand-mark">NN</span><span><b>NoNameTutor</b><small>Class 9 · Physics</small></span></button>
       <nav className="top-nav">
